@@ -3,7 +3,7 @@ import gradio as gr
 import joblib
 
 # Load the trained model
-model = joblib.load("loan_approval_model.pkl")
+model = joblib.load("loan_ model (1).pkl")
 
 # Prediction Function
 def predict_loan(applicant_name,
